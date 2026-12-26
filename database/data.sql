@@ -1,3 +1,5 @@
+CREATE DATABASE IF NOT EXISTS db_proyek_saya;
+USE db_proyek_saya;
 CREATE TABLE users (
     id_user INT AUTO_INCREMENT PRIMARY KEY,
     npm VARCHAR(20) NOT NULL UNIQUE,
