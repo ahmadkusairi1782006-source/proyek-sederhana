@@ -37,8 +37,8 @@ session_start();
 <body>
     <h2>Login Sistem Praktikum</h2>
     <form action="" method="POST">
-        <label>NPM / Username:</label><br>
-        <input type="text" name="username" required placeholder="nama lengkap"><br><br>
+        <label>NPM </label><br>
+        <input type="text" name="npm" required placeholder="masukan npm"><br><br>
 
         <label>Password:</label><br>
         <input type="password" name="password" required placeholder="password"><br><br>
