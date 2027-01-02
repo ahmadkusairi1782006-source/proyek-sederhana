@@ -24,7 +24,7 @@ session_start();
             exit();
         }
     } else {
-          echo "Username atau password salah!";
+          echo "npm atau password salah!";
       }
         }
 ?>  
